@@ -4,9 +4,7 @@
 
 
 ## 🌐 Socials:
-www.linkedin.com/in/
-thrisha-chakkilla-4381823a1
-Vanity URL name
+https://www.linkedin.com/in/thrisha-chakkilla-4381823a1?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 Email ID - thrisha755@gmail.com
 
